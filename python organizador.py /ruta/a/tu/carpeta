@@ -1,0 +1,16 @@
+
+## Características
+- ✅ Clasifica automáticamente por extensiones comunes.
+- ✅ Crea las carpetas de destino si no existen.
+- ✅ Evita sobrescribir archivos con el mismo nombre (añade un contador automáticamente).
+- ✅ Ignora el propio script y subcarpetas existentes.
+- ✅ Muestra un resumen detallado al finalizar.
+
+## Extensiones soportadas
+- **Imágenes**: `.jpg`, `.jpeg`, `.png`, `.gif`, `.bmp`, `.svg`, `.webp`, `.tiff`
+- **Documentos**: `.pdf`, `.doc`, `.docx`, `.txt`, `.xls`, `.xlsx`, `.ppt`, `.pptx`, `.odt`, `.rtf`, `.csv`
+- **Videos**: `.mp4`, `.avi`, `.mkv`, `.mov`, `.wmv`, `.flv`, `.webm`, `.m4v`
+
+## Notas
+- El script mueve los archivos físicamente. Asegúrate de tener una copia de seguridad si lo ejecutas en carpetas críticas.
+- Si un archivo tiene una extensión no listada, será ignorado. Puedes agregar nuevas extensiones editando el diccionario `CATEGORIAS` en el código.
